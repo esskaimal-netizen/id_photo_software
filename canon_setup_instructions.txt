@@ -1,0 +1,18 @@
+
+# Canon 600D Integration Instructions
+
+To enable the Canon 600D features in this application, you must provide the official Canon EDSDK 2.13 or compatible DLLs.
+
+## Steps:
+1. Obtain the **Canon EDSDK** (from Canon Developer Community or other sources).
+2. Copy the following files into this project folder (`c:\Users\FRONTIER\id photo sw\`):
+   - `EDSDK.dll`
+   - `EdsImage.dll` (if included with your SDK version)
+   - `EdsImage.lib` (optional)
+
+## Usage:
+1. Connect your Canon 600D via USB.
+2. Ensure no other software (like EOS Utility) is running and controlling the camera.
+3. Start the application (`start_app.bat` or `python main.py`).
+4. If the DLLs are found and the camera is connected, you will see Camera Settings (ISO, Av, Tv) appear in the sidebar.
+5. Check "Burst Mode" to take 3 photos in sequence and select the best one.
